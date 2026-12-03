@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Courses</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q7.js" defer></script>
+
+    <style>
+        .course {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid gray;
+        }
+
+        .match {
+            background-color: yellow;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Online Learning Platform</h1>
+    </header>
+
+    <main>
+        <section>
+            <input type="text" id="search"
+                   placeholder="Search courses...">
+
+            <button id="clear">Clear Search</button>
+
+            <p id="count">Total Courses: 5</p>
+
+            <div id="courseList">
+                <article class="course">
+                    <span>Java Programming</span>
+                </article>
+
+                <article class="course">
+                    <span>Python Programming</span>
+                </article>
+
+                <article class="course">
+                    <span>Web Development</span>
+                </article>
+
+                <article class="course">
+                    <span>Cloud Computing</span>
+                </article>
+
+                <article class="course">
+                    <span>Data Science</span>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

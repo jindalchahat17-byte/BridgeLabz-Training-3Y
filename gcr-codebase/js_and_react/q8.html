@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Blog Posts</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q8.js" defer></script>
+
+    <style>
+        .post {
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid gray;
+        }
+
+        .featured {
+            background-color: lightyellow;
+            border: 2px solid orange;
+        }
+
+        .tag {
+            color: blue;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blog Management Panel</h1>
+    </header>
+
+    <main>
+        <section>
+            <button id="add">Add New Post</button>
+            <button id="prepend">Prepend Featured Post</button>
+            <button id="remove">Remove Last Post</button>
+            <button id="tag">Add Tag</button>
+            <button id="highlight">Highlight Keywords</button>
+
+            <div id="posts">
+                <article class="post">
+                    <h2>Learning JavaScript</h2>
+                    <p>JavaScript is a popular programming language.</p>
+                </article>
+
+                <article class="post">
+                    <h2>Introduction to jQuery</h2>
+                    <p>jQuery makes JavaScript easier.</p>
+                </article>
+
+                <article class="post">
+                    <h2>Cloud Computing</h2>
+                    <p>Cloud computing provides online services.</p>
+                </article>
+
+                <article class="post">
+                    <h2>Web Development</h2>
+                    <p>Learn HTML, CSS and JavaScript.</p>
+                </article>
+
+                <article class="post">
+                    <h2>Data Science</h2>
+                    <p>Data science helps analyze information.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

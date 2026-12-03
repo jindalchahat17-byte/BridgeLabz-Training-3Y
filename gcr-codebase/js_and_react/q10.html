@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q10.js" defer></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        form {
+            width: 350px;
+        }
+
+        input {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 20px;
+        }
+
+        #message {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>User Registration</h1>
+    </header>
+
+    <main>
+        <section>
+            <form id="registerForm">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter email">
+
+                <label for="password">Password:</label>
+                <input type="password" id="password"
+                       placeholder="Enter password">
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
+</body>
+</html>

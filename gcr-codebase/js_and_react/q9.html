@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-jQuery Dashboard</title>
+
+    <!-- First jQuery version -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Second jQuery version -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="q9.js" defer></script>
+
+    <style>
+        .widget {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .active {
+            background-color: lightgreen;
+        }
+
+        #modal {
+            display: none;
+            padding: 20px;
+            background-color: lightyellow;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+
+    <main>
+        <section id="carousel" class="widget">
+            <h2>Carousel Slider</h2>
+            <p id="slide">Slide 1</p>
+        </section>
+
+        <section id="widget1" class="widget" title="First Dashboard Widget">
+            <h2>Widget 1</h2>
+            <p>Sales Information</p>
+        </section>
+
+        <section id="widget2" class="widget" title="Second Dashboard Widget">
+            <h2>Widget 2</h2>
+            <p>Student Information</p>
+        </section>
+
+        <section id="widget3" class="widget" title="Third Dashboard Widget">
+            <h2>Widget 3</h2>
+            <p>Performance Information</p>
+        </section>
+
+        <section id="widget4" class="widget" title="Fourth Dashboard Widget">
+            <h2>Widget 4</h2>
+            <p>Cloud Information</p>
+        </section>
+
+        <button id="notify">Show Notification</button>
+
+        <div id="modal">
+            <p>You have a new notification!</p>
+            <button id="close">Close</button>
+        </div>
+    </main>
+</body>
+</html>

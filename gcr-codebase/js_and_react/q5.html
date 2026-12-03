@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Team Directory</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q5.js" defer></script>
+
+    <style>
+        .department {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .employee {
+            padding: 8px;
+            margin: 5px;
+            background-color: lightgray;
+        }
+
+        .highlight {
+            background-color: yellow;
+        }
+
+        .contact {
+            display: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Team Members Directory</h1>
+    </header>
+
+    <main>
+        <section class="department">
+            <h2>IT Department</h2>
+
+            <div class="team">
+                <div class="employee manager">
+                    <span>Rahul - Manager</span>
+                    <span class="contact">Email: rahul@example.com</span>
+                </div>
+
+                <div class="employee">
+                    <span>Aman - Developer</span>
+                    <span class="contact">Email: aman@example.com</span>
+                </div>
+
+                <div class="employee">
+                    <span>Priya - Tester</span>
+                    <span class="contact">Email: priya@example.com</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="department">
+            <h2>HR Department</h2>
+
+            <div class="team">
+                <div class="employee manager">
+                    <span>Neha - Manager</span>
+                    <span class="contact">Email: neha@example.com</span>
+                </div>
+
+                <div class="employee">
+                    <span>Riya - Recruiter</span>
+                    <span class="contact">Email: riya@example.com</span>
+                </div>
+
+                <div class="employee">
+                    <span>Arjun - Coordinator</span>
+                    <span class="contact">Email: arjun@example.com</span>
+                </div>
+            </div>
+        </section>
+
+        <button id="random">Select Random Employee</button>
+        <button id="collapse">Collapse Team</button>
+        <button id="expand">Expand Team</button>
+    </main>
+</body>
+</html>

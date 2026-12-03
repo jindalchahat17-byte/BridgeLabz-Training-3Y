@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive FAQ</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q3.js" defer></script>
+
+    <style>
+        .question {
+            padding: 10px;
+            background: lightgray;
+            cursor: pointer;
+        }
+
+        .answer {
+            display: none;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frequently Asked Questions</h1>
+    </header>
+
+    <main>
+        <section>
+            <article>
+                <h3 class="question">What is jQuery?</h3>
+                <p class="answer">jQuery is a JavaScript library.</p>
+            </article>
+
+            <article>
+                <h3 class="question">What is HTML?</h3>
+                <p class="answer">HTML is used to structure web pages.</p>
+            </article>
+
+            <article>
+                <h3 class="question">What is CSS?</h3>
+                <p class="answer">CSS is used to style web pages.</p>
+            </article>
+
+            <article>
+                <h3 class="question">What is JavaScript?</h3>
+                <p class="answer">JavaScript adds functionality to websites.</p>
+            </article>
+
+            <article>
+                <h3 class="question">What is AJAX?</h3>
+                <p class="answer">AJAX allows asynchronous data exchange.</p>
+            </article>
+        </section>
+
+        <input type="text" id="answerInput" placeholder="Enter your answer">
+    </main>
+</body>
+</html>
